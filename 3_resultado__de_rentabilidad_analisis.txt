@@ -1,0 +1,12 @@
+PS C:\Github\Telecom_project> & C:/Github/Telecom_project/venv/Scripts/Activate.ps1
+(venv) PS C:\Github\Telecom_project> & C:/Github/Telecom_project/venv/Scripts/python.exe c:/Github/Telecom_project/3_rentabilidad_analisis.py
+c:\Github\Telecom_project\3_rentabilidad_analisis.py:30: UserWarning: pandas only supports SQLAlchemy connectable (engine/connection) or database string URI or sqlite3 DBAPI2 connection. Other DBAPI2 objects are not tested. Please consider using SQLAlchemy.
+  df = pd.read_sql(query, conn)
+Conexión exitosa y datos cargados en DataFrame de Pandas.
+  Plan_Contratado  Ingreso_Mensual  Costo_Adquisicion Fecha_Inicio   Fecha_Fin Canal_Adquisicion
+0         Premium            79.99               55.0   2023-01-15        None        CallCenter
+1         BÃ¡sico            24.50               12.5   2024-05-20  2024-09-01               Web
+2      Intermedio            48.99               38.0   2023-11-01        None            Tienda
+3         Premium            68.90               62.0   2023-03-25        None        CallCenter
+4         BÃ¡sico            29.99               18.0   2024-01-10        None               Web
+(venv) PS C:\Github\Telecom_project>
