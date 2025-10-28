@@ -41,7 +41,7 @@ El Plan Premium no está justificando su inversión. Se debe reducir el CAC o in
 Para demostrar el dominio en **Modelado Financiero y Pricing**, se utilizó la herramienta **Buscar Objetivo de Excel** para forzar un Ratio LTV/CAC de 3.0 en el Plan Premium, manteniendo el CAC actual.
 
 * **Herramienta:** Archivo `4_pricing_sensibilidad.xlsx`
-* **Decisión:** El nuevo precio requerido ($X.XX) justifica un ajuste de tarifas o, alternativamente, nos obliga a reasignar presupuestos de adquisición de clientes costosos.
+* **Decisión:** El nuevo precio requerido ($90.26) justifica un ajuste de tarifas o, alternativamente, nos obliga a reasignar presupuestos de adquisición de clientes costosos.
 
 ---
 
