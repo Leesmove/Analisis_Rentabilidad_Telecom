@@ -1,0 +1,16 @@
+# Carpetas y Archivos de Python / Ambientes Virtuales
+venv/
+env_rentabilidad/
+__pycache__/
+*.pyc
+*.egg-info/
+
+# Archivos de Datos Grandes que deben ser ignorados
+*.csv
+*.xlsx
+*.sql
+*.txt
+
+# Archivos de macOS/Windows
+.DS_Store
+Thumbs.db
