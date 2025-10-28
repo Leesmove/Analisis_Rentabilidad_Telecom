@@ -1,7 +1,7 @@
 # 📈 PROYECTO DE RENTABILIZACIÓN DE PLANES EN TELECOMUNICACIONES
 ### Simulador de LTV, CHURN y Estrategia de Pricing (Modelo para el Sector de Suscripciones)
 
-**Candidata:** Esperanza Monroy | **Rol Simulado:** Analista de Rentabilización
+**Por:** Hope Move | **Rol Simulado:** Analista de Rentabilización
 **Objetivo:** Analizar la eficiencia de los planes de servicio (Básico, Intermedio, Premium) para identificar oportunidades de crecimiento sostenible y optimizar la estrategia de Pricing.
 
 ---
